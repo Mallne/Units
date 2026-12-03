@@ -7,7 +7,7 @@ android-compileSdk = "37"
 android-minSdk = "24"
 ben-manes-versions-v = "0.67.0"
 dependency-analysis-v = "3.21.0"
-kotlin = "2.4.21"
+kotlin = "2.5.0"
 serialization = "1.13.0"
 version-catalog-update-v = "1.1.2"
 
